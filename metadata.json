@@ -1,0 +1,9 @@
+{
+  "name": "Remix: Medicare AI v6.0 - Hospital Nervous System",
+  "description": "Institutional Intelligence with v6.0 MITRA Relational Guard and PRAGNYA Collective Awareness Logic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
